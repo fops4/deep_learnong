@@ -1,0 +1,39 @@
+{
+  "best_model_name": "Modèle 1 : ANN Sans Régularisation",
+  "keras_model_file": "best_insurance_model_tf.keras",
+  "preprocessor_file": "insurance_preprocessor.joblib",
+  "uses_feature_engineering": false,
+  "input_dim": 34,
+  "class_names": [
+    "Medicaid",
+    "Medicare",
+    "Private",
+    "Self-Pay"
+  ],
+  "raw_feature_columns": [
+    "Age",
+    "Gender",
+    "State",
+    "Tenure_Months",
+    "Specialty",
+    "Visits_Last_Year",
+    "Missed_Appointments",
+    "Days_Since_Last_Visit",
+    "Overall_Satisfaction",
+    "Wait_Time_Satisfaction",
+    "Staff_Satisfaction",
+    "Provider_Rating",
+    "Avg_Out_Of_Pocket_Cost",
+    "Billing_Issues",
+    "Portal_Usage",
+    "Referrals_Made",
+    "Distance_To_Facility_Miles",
+    "Churned"
+  ],
+  "test_metrics": {
+    "accuracy": 0.3875,
+    "macro_f1": 0.3821,
+    "roc_auc_ovr": 0.662,
+    "log_loss": 2.2363
+  }
+}
